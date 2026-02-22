@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Opener</title>
+    <link rel="stylesheet" href="popup.css">
+    <!-- Importing Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Velocity</h1>
+            <p>Paste your URLs below</p>
+        </header>
+
+        <main>
+            <div class="input-wrapper">
+                <textarea id="urlInput" placeholder="example.com, google.com..."></textarea>
+                <div class="focus-border"></div>
+            </div>
+            
+            <div class="actions">
+                <button id="openBtn">
+                    <span class="btn-text">Open URLs</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+            
+            <div id="status" class="status"></div>
+        </main>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
